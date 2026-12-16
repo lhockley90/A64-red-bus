@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Owner's side | A64 Red Bus Cafe draft</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#201d1f">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;600;700&family=Hammersmith+One&display=swap">
+<link rel="stylesheet" href="shared.css">
+<style>
+.hd{background:var(--tar);color:#fff;padding:28px max(16px,5vw) 34px}.hd .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:end}
+.hd h1{font-size:clamp(30px,4.6vw,46px);max-width:20ch}.hd p{color:#d9d0cc;margin-top:10px;max-width:60ch}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--red);color:#fff;padding-inline:max(16px,5vw)}
+.figs div{padding:20px 14px 20px 0}.figs b{display:block;font:400 clamp(32px,4.6vw,48px)/1 var(--head)}.figs span{font-size:16px;line-height:1.25;display:block;margin-top:6px}
+.band{padding-block:clamp(34px,4.4vw,60px)}.band+.band{border-top:1px solid var(--line)}
+.h{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:end;margin-bottom:18px}.h h2{font-size:clamp(26px,3.4vw,36px)}
+.ords{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:16px}
+.ord{background:var(--butter);padding:18px;border-radius:10px;display:flex;flex-direction:column;gap:6px}.ord.ok{background:#e4efe6}.ord h3{display:flex;justify-content:space-between;gap:10px}
+.ord ul{margin:4px 0;padding:0;list-style:none}.ord .al{background:#a10d22;color:#fff;font-weight:700;padding:6px 10px;border-radius:6px}.ord .btn{margin-top:auto}
+.crew{background:var(--tar);color:#fff}.crew .note{color:#d9d0cc}
+.win{background:var(--butter);padding:clamp(18px,3vw,30px);border-radius:12px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:20px 40px;align-items:center;margin-bottom:26px}
+.bub{background:#fff;border-radius:16px 16px 4px 16px;padding:16px 18px;font-size:17px}.win .btn{margin-top:14px}
+.f{display:flex;flex-wrap:wrap;gap:8px}.f button{min-height:44px;padding:8px 14px;border:0;border-radius:8px;background:#f5e9e7;font:600 16px/1 var(--body);color:var(--ink);cursor:pointer}.f button[aria-pressed=true]{background:var(--ink);color:#fff}
+.c{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1.1fr) minmax(0,.9fr) minmax(0,.9fr) minmax(0,1.1fr);gap:4px 18px;padding:13px 0;border-bottom:1px solid var(--line);align-items:center}
+.c.t{font-weight:700;color:var(--mute);font-size:15px;border-bottom:3px solid var(--red)}.c b{display:block}.c small{font-size:14px;color:var(--mute)}
+.wn{display:flex;gap:4px}.wn i{width:20px;height:15px;border-radius:3px;border:1.5px solid var(--ink)}.wn i.x{background:var(--red)}
+.tag{justify-self:start;padding:4px 10px;border-radius:6px;font-weight:700;font-size:15px;background:#eee7e4}.tag.q{background:#a10d22;color:#fff}.tag.r{background:#d9ecdd;color:#134a28}.tag.d{background:var(--butter)}
+.msgs{display:grid;gap:0}.m{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr) auto;gap:10px 28px;padding:18px 0;border-bottom:1px solid var(--line);align-items:start}.m textarea{margin:0;resize:vertical}
+.sw{position:relative;width:60px;height:34px;display:block}.sw input{position:absolute;inset:-5px;width:70px;height:44px;margin:0;opacity:0;cursor:pointer;z-index:1}.sw span{position:absolute;inset:0;border-radius:17px;background:#9a8c87;transition:.15s}.sw span::after{content:"";position:absolute;width:26px;height:26px;left:4px;top:4px;border-radius:50%;background:#fff;transition:.15s}.sw input:checked+span{background:var(--ok)}.sw input:checked+span::after{left:30px}.sw input:focus-visible+span{outline:3px solid #1b66d6;outline-offset:2px}
+.bars{display:grid;gap:12px}.bars div{display:grid;grid-template-columns:130px minmax(0,1fr) 40px;gap:12px;align-items:center}.bars i{display:block;height:28px;background:var(--red);border-radius:0 5px 5px 0}.bars b{font:400 22px/1 var(--head)}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(30px,5vw,70px)}
+@media(max-width:780px){.hd .in,.win,.split{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.figs div:nth-child(n+3){padding-top:0}
+.c{grid-template-columns:minmax(0,1fr) auto}.c.t{display:none}.c .p{display:none}.c>div:first-child{grid-row:1/3}.c .tag,.c .wn{grid-column:2;justify-self:end}.m{grid-template-columns:minmax(0,1fr) auto}.m textarea{grid-column:1/-1;grid-row:2}}
+</style>
+</head>
+<body>
+<div class="draft"><span>Draft. The people below are made up, apart from anything you send through the site on this phone.</span><a href="/">Back to the customer site</a></div>
+<header class="hd"><div class="in"><div><h1>Who's coming, and who's stopped coming</h1><p>Every order and Bus Pass lands here. The site does the remembering, so you can stay at the grill.</p></div><a class="btn y" href="/#menu">Send a test order</a></div></header>
+<section class="figs" id="figs" aria-label="Key numbers"></section>
+<main>
+<section class="band"><div class="in"><div class="h"><h2>Orders to make</h2><p class="note">Tap Ready and the customer gets a text.</p></div><div class="ords" id="ords"></div></div></section>
+<section class="band"><div class="in"><div class="h"><h2>Bring them back</h2></div><div class="win" id="win"></div>
+<div class="h"><div class="f" id="flt" role="group" aria-label="Show"></div></div><div id="cust"></div></div></section>
+<section class="band"><div class="in"><div class="h"><h2>Texts that send themselves</h2><p class="note">Change the wording or switch any of them off.</p></div><div class="msgs" id="msgs"></div></div></section>
+<section class="band"><div class="in split"><div><h2 style="font-size:clamp(26px,3.4vw,36px);margin-bottom:20px">How they found you</h2><div class="bars" id="found"></div></div><div><h2 style="font-size:clamp(26px,3.4vw,36px);margin-bottom:20px">When they pass</h2><div class="bars" id="when"></div></div></div></section>
+</main>
+<script src="shared.js"></script>
+<script>
+{
+const D=864e5,now=Date.now();
+// Made-up customers. Numbers are from Ofcom's range reserved for drama, so they reach nobody.
+const S=[['Martin','900112',11,2,3,9350,1,'Weekday mornings','Driving past'],['Shaz','900145',8,4,5,5920,1,'On the motorbike','A friend'],['Dave P','900163',14,31,2,12180,1,'Weekday mornings','Driving past'],['Ellen','900178',3,9,3,2640,1,'Weekends','Google'],['Tariq','900190',6,38,1,4470,1,'Working nearby','Driving past'],['Joanne','900204',1,1,1,1030,0,'Weekends','Facebook'],['Big Col','900227',9,6,4,8010,1,'On the motorbike','Driving past'],['Priya','900231',4,27,4,3180,1,'Weekends','Google'],['Stu','900259',1,12,1,580,0,'Working nearby','Driving past'],['Wendy','900266',5,45,0,4150,0,'Weekends','Driving past'],['Kieran','900283',7,3,2,5390,1,'Weekday mornings','A friend'],['Anna','900298',2,16,2,1760,1,'Weekends','Google']]
+ .map(a=>({name:a[0],mobile:'07700 '+a[1],visits:a[2],last:now-a[3]*D,stamps:a[4],spent:a[5],texts:!!a[6],passing:a[7],found:a[8],pass:true}));
+const mine=load('people',[]).map(p=>({...p,you:true}));
+const P=[...mine,...S],ago=p=>p.last?Math.round((now-p.last)/D):null;
+const kind=p=>!p.visits?'new':ago(p)>21?'quiet':p.visits>=4?'regular':p.visits===1?'new':'some';
+const quiet=P.filter(p=>kind(p)==='quiet'),yes=quiet.filter(p=>p.texts),vis=P.reduce((a,p)=>a+p.visits,0),sp=P.reduce((a,p)=>a+p.spent,0),back=P.filter(p=>p.visits>1).length;
+$('#figs').innerHTML=[[P.length,'people on your list'],[back,'have come back at least once'],[gbp(Math.round(sp/vis)),'average order'],[quiet.length,'not seen for three weeks']].map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('');
+
+const demo=[{no:'#40',name:'Martin',items:[{id:'best',q:1,sauce:'Brown sauce'},{id:'tea',q:1}],whenLabel:'tomorrow at 7:30am',total:730},{no:'#39',name:'Big Col',items:[{id:'full',q:2},{id:'cof',q:2}],whenLabel:'tomorrow at 9:15am',total:2140,allergy:'One with no egg, egg allergy'}];
+const ready=new Set();
+function ords(){const o=[...load('orders',[]).slice(0,6),...demo],c=load('crews',[]);
+ $('#ords').innerHTML=c.map(x=>`<article class="ord crew"><h3><span>Big order</span><span>${+x.q} people</span></h3><p>${esc(x.name)}, ${esc(x.mobile)}</p><p><b>${esc(dayName(x.day,london().day))}</b></p>${x.notes?`<p>${esc(x.notes)}</p>`:''}<p class="note">Ring them back to sort the order.</p></article>`).join('')+o.map(x=>{const k=ready.has(x.no);return `<article class="ord${k?' ok':''}"><h3><span>${esc(x.no)} ${esc(x.name)}</span><span>${gbp(+x.total)}</span></h3><p><b>${esc(x.whenLabel.replace(/^t/,'T'))}</b></p><ul>${x.items.filter(i=>ITEM[i.id]).map(i=>`<li>${+i.q} ${ITEM[i.id].n}${i.sauce?', '+esc(i.sauce.toLowerCase()):''}</li>`).join('')}</ul>${x.allergy?`<p class="al">Allergy: ${esc(x.allergy)}</p>`:''}${x.notes?`<p>${esc(x.notes)}</p>`:''}${k?`<p><b>Ready.</b> In the live version, ${esc(x.name)} gets the text now.</p>`:`<button class="btn s" data-r="${esc(x.no)}">Ready</button>`}</article>`}).join('')}
+
+let nudged=false;
+function win(){$('#win').innerHTML=`<div><h3 style="font-size:26px">${quiet.length} people haven't been in for three weeks</h3><p style="margin-top:8px">${yes.map(p=>esc(p.name)).join(', ')} said yes to texts${quiet.length>yes.length?`, so ${yes.length} of the ${quiet.length} can have this one`:''}.</p>${nudged?`<p style="margin-top:14px"><b>In the live version, ${yes.length} texts would go now.</b> Nothing was sent from this draft.</p>`:`<button class="btn" id="nudge">Text all ${yes.length}</button>`}</div><p class="bub">${esc(msg('quiet').replace('{name}',yes[0]?.name||'Dave'))}</p>`}
+
+let f='all';const F={all:'Everyone',regular:'Regulars',quiet:'Gone quiet',new:'New',due:'Free drink due'};
+const due=p=>p.stamps>=STAMPS,pick=k=>P.filter(p=>k==='all'||(k==='due'?due(p):kind(p)===k));
+function cust(){$('#flt').innerHTML=Object.keys(F).map(k=>`<button data-f="${k}" aria-pressed="${f===k}">${F[k]} ${pick(k).length}</button>`).join('');
+ const L=pick(f);$('#cust').innerHTML=`<div class="c t"><span>Customer</span><span>Usually passes</span><span>Visits</span><span>Windows</span><span>Last in</span></div>`+(L.length?L.map(p=>{const k=kind(p),a=ago(p);return `<div class="c"><div><b>${esc(p.name)}${p.you?' (you)':''}</b><small>${esc(p.mobile)}${p.texts?'':', no texts'}</small></div><span class="p">${esc(p.passing||'Not said')}</span><span class="p">${p.visits}, ${gbp(p.spent)}</span><div class="wn" role="img" aria-label="${p.stamps} of 5 windows">${[0,1,2,3,4].map(i=>`<i class="${i<p.stamps?'x':''}"></i>`).join('')}</div><span class="tag ${due(p)?'d':k==='quiet'?'q':k==='regular'?'r':''}">${a===null?'Not yet':a===0?'Today':a===1?'Yesterday':a+' days ago'}</span></div>`}).join(''):'<p style="padding:20px 0">Nobody here right now.</p>')}
+
+const M=[['got','As soon as they order','Thanks {name}, your order is in. Collect round the back of the bus.',0],['ready','When you tap Ready','{name}, your order is ready. Come round the back of the bus.',0],['review','The day after a first visit','Thanks for stopping at the Red Bus, {name}. Got a minute to leave us a Google review? [link]',1],['quiet','Not seen for three weeks','Hi {name}, we have not seen you at the bus for a bit. Show this text for a free hot drink with any breakfast this week. Reply STOP to opt out.',1],['full','When the fifth window fills','Full bus, {name}. Your next hot drink is free.',0],['bday','First of their birthday month','Happy birthday month from the Red Bus, {name}. Your hot drink is on us this month. Reply STOP to opt out.',1]];
+const ms=load('msgs',{});const msg=k=>ms[k]?.t??M.find(m=>m[0]===k)[2];
+$('#msgs').innerHTML=M.map(m=>`<div class="m"><div><b>${m[1]}</b><br><small style="font-size:15px;color:var(--mute)">${m[3]?'Only to people who said yes to texts':'Part of their order or pass'}</small></div><textarea id="m-${m[0]}" rows="3" aria-label="Text sent: ${m[1]}">${esc(msg(m[0]))}</textarea><label class="sw"><input type="checkbox" id="s-${m[0]}" ${ms[m[0]]?.off?'':'checked'} aria-label="${m[1]}"><span></span></label></div>`).join('');
+const bars=(id,k,o)=>{const n=o.map(v=>P.filter(p=>p[k]===v).length),mx=Math.max(...n,1);$(id).innerHTML=o.map((v,i)=>[v,n[i]]).sort((a,b)=>b[1]-a[1]).map(([v,x])=>`<div><span>${v}</span><i style="width:${x/mx*100}%"></i><b>${x}</b></div>`).join('')};
+bars('#found','found',['Driving past','Google','A friend','Facebook']);bars('#when','passing',['Weekday mornings','Weekends','On the motorbike','Working nearby']);
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.r){ready.add(b.dataset.r);ords()}if(b.dataset.f){f=b.dataset.f;cust();document.querySelector(`[data-f="${f}"]`).focus()}if(b.id==='nudge'){nudged=true;win()}});
+document.addEventListener('input',e=>{const [a,k]=e.target.id.split('-');if(a==='m'||a==='s'){ms[k]={...ms[k],...(a==='m'?{t:e.target.value}:{off:!e.target.checked})};save('msgs',ms);if(k==='quiet')win()}});
+ords();win();cust();
+}
+</script>
+</body>
+</html>
